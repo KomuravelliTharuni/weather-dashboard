@@ -4,17 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather Dashboard</title>
-    <meta name="description" content="Live weather dashboard built with async JavaScript and a public REST API.">
-    <meta name="keywords" content="weather dashboard, async JavaScript, REST API, live weather, city search">
+    <title>Modern Catalog Store</title>
+    <meta name="description" content="A modern product catalog with client-side routing, cart persistence, and responsive UI built with vanilla JavaScript.">
+    <meta name="keywords" content="product catalog, shopping cart, vanilla JavaScript, client-side routing, e-commerce demo">
     <meta name="author" content="Komuravelli Tharuni">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://example.com/index.html">
-    <meta property="og:title" content="Weather Dashboard">
-    <meta property="og:description" content="A live weather dashboard that fetches current city weather data using async JavaScript and RESTful APIs.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://example.com/index.html">
-    <meta name="theme-color" content="#0b1120">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -23,10 +17,11 @@
 
     <header class="site-header" role="banner">
         <div class="container header-inner">
-            <a class="brand" href="index.html" aria-label="Home">Tharuni</a>
+            <a class="brand" href="#/catalog" aria-label="Home">Modern Shop</a>
             <nav aria-label="Primary navigation">
                 <ul class="nav-list">
-                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="#/catalog">Catalog</a></li>
+                    <li><a href="#/cart">Cart <span id="cartCount" class="cart-badge">0</span></a></li>
                 </ul>
             </nav>
             <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle theme">🌙</button>
@@ -34,70 +29,27 @@
     </header>
 
     <main id="maincontent" class="site-main">
-        <section class="page-hero" aria-labelledby="weather-heading">
+        <section class="page-hero" aria-labelledby="shop-heading">
             <div class="container">
-                <p class="top-title">Weather Dashboard</p>
-                <h1 id="weather-heading">Search current weather by city</h1>
-                <p class="hero-copy">Use async JavaScript and a public REST API to fetch live weather metrics for any city.</p>
+                <p class="top-title">Lifestyle Store</p>
+                <h1 id="shop-heading">Explore curated gear for home, work, and travel.</h1>
+                <p class="hero-copy">Browse our product catalog with real-time filtering, carts stored in local storage, and a responsive single-page experience.</p>
             </div>
         </section>
 
-        <section class="weather-dashboard" aria-labelledby="dashboard-heading">
-            <div class="container">
-                <div class="weather-grid">
-                    <div class="weather-card">
-                        <h2 id="dashboard-heading">Search city weather</h2>
-                        <form id="weatherForm" class="weather-form" autocomplete="off">
-                            <label class="sr-only" for="cityInput">City name</label>
-                            <input id="cityInput" name="city" type="text" placeholder="Enter a city name" aria-label="Enter a city name">
-                            <button class="button primary" type="submit">Search</button>
-                        </form>
-                        <p id="weatherStatus" class="weather-status">Type a city name and press Search to view live weather.</p>
-                        <div id="weatherResult" class="weather-result" hidden>
-                            <div class="weather-summary">
-                                <p class="weather-location" id="weatherLocation"></p>
-                                <p class="weather-description" id="weatherDescription"></p>
-                            </div>
-                            <div class="weather-details-grid">
-                                <div class="weather-detail">
-                                    <span class="weather-label">Temperature</span>
-                                    <strong class="weather-value" id="weatherTemperature"></strong>
-                                </div>
-                                <div class="weather-detail">
-                                    <span class="weather-label">Humidity</span>
-                                    <strong class="weather-value" id="weatherHumidity"></strong>
-                                </div>
-                                <div class="weather-detail">
-                                    <span class="weather-label">Wind speed</span>
-                                    <strong class="weather-value" id="weatherWind"></strong>
-                                </div>
-                                <div class="weather-detail">
-                                    <span class="weather-label">Updated</span>
-                                    <strong class="weather-value" id="weatherUpdated"></strong>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="weather-card weather-notes">
-                        <h2>How it works</h2>
-                        <p>This app uses the Open-Meteo public REST API to get live weather for the searched city. It performs geocoding first, then fetches current conditions and humidity data.</p>
-                        <ul>
-                            <li>Async JavaScript with <code>fetch</code> and <code>async/await</code></li>
-                            <li>Network error handling for failed requests</li>
-                            <li>Nested JSON parsing and dynamic UI rendering</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        <section class="catalog-shell">
+            <div class="container" id="router-view"></div>
         </section>
     </main>
 
     <footer class="site-footer" role="contentinfo">
         <div class="container footer-inner">
-            <p>© 2026 Weather Dashboard — Built with async JavaScript and public REST APIs.</p>
+            <p>© 2026 Modern Store — Built with vanilla JavaScript, JSON data, and client-side routing.</p>
         </div>
     </footer>
+
     <script src="js/script.js" defer></script>
+    <script type="module" src="js/app.js" defer></script>
 </body>
 
 </html>

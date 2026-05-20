@@ -1,0 +1,170 @@
+[
+  {
+    "id": "luna-sneakers",
+    "name": "Luna Performance Sneakers",
+    "category": "Footwear",
+    "price": 128,
+    "rating": 4.8,
+    "reviews": [
+      {"name": "Maya", "rating": 5, "comment": "So comfortable for all-day wear."},
+      {"name": "Evan", "rating": 4, "comment": "Great style, fits true to size."}
+    ],
+    "specs": {
+      "Upper": "Breathable knit mesh",
+      "Sole": "Lightweight EVA foam",
+      "Support": "Arch stabilizer"
+    },
+    "variants": [
+      {"color": "Nebula Blue", "stock": 12},
+      {"color": "Moonstone Gray", "stock": 9}
+    ],
+    "summary": "High-performance sneakers with adaptive cushioning for city runners and everyday comfort."
+  },
+  {
+    "id": "solstice-hybrid-jacket",
+    "name": "Solstice Hybrid Jacket",
+    "category": "Outerwear",
+    "price": 198,
+    "rating": 4.7,
+    "reviews": [
+      {"name": "Aria", "rating": 5, "comment": "Keeps me warm without feeling bulky."},
+      {"name": "Noah", "rating": 4, "comment": "Excellent water resistance and fit."}
+    ],
+    "specs": {
+      "Shell": "Recycled ripstop",
+      "Lining": "Thermal mesh",
+      "Weather": "Water-resistant"
+    },
+    "variants": [
+      {"color": "Forest Green", "stock": 7},
+      {"color": "Charcoal Black", "stock": 5}
+    ],
+    "summary": "A lightweight, weather-ready jacket built for layered comfort and polished city style."
+  },
+  {
+    "id": "arcadia-weekender-bag",
+    "name": "Arcadia Weekender Bag",
+    "category": "Accessories",
+    "price": 99,
+    "rating": 4.6,
+    "reviews": [
+      {"name": "Lina", "rating": 5, "comment": "Perfect size for short trips and well organized."},
+      {"name": "Sam", "rating": 4, "comment": "Durable and looks premium."}
+    ],
+    "specs": {
+      "Volume": "28 L",
+      "Material": "Waxed canvas",
+      "Pockets": "7 exterior/interior compartments"
+    },
+    "variants": [
+      {"color": "Sandstone", "stock": 14},
+      {"color": "Midnight Navy", "stock": 10}
+    ],
+    "summary": "A versatile weekender bag with thoughtful organization and rugged premium materials."
+  },
+  {
+    "id": "nova-espresso-mug",
+    "name": "Nova Espresso Mug",
+    "category": "Home",
+    "price": 26,
+    "rating": 4.9,
+    "reviews": [
+      {"name": "Kai", "rating": 5, "comment": "Keeps my espresso warm and looks sleek."},
+      {"name": "Zoe", "rating": 5, "comment": "Great weight and texture."}
+    ],
+    "specs": {
+      "Capacity": "10 oz",
+      "Finish": "Matte ceramic",
+      "Care": "Dishwasher safe"
+    },
+    "variants": [
+      {"color": "Cloud White", "stock": 20},
+      {"color": "Slate", "stock": 16}
+    ],
+    "summary": "A refined ceramic mug designed for espresso lovers who want polished minimalism on their countertop."    
+  },
+  {
+    "id": "terra-sampler-set",
+    "name": "Terra Candle Sampler",
+    "category": "Home",
+    "price": 42,
+    "rating": 4.5,
+    "reviews": [
+      {"name": "Priya", "rating": 5, "comment": "The scents are subtle and long-lasting."},
+      {"name": "Jules", "rating": 4, "comment": "Lovely gift set for the holidays."}
+    ],
+    "specs": {
+      "Notes": "Cedarwood, citrus, vanilla",
+      "Burn Time": "20 hours each",
+      "Materials": "Soy wax"
+    },
+    "variants": [
+      {"color": "Amber", "stock": 11},
+      {"color": "Sage", "stock": 8}
+    ],
+    "summary": "A premium candle collection with layered fragrances for a calm, refined home atmosphere."
+  },
+  {
+    "id": "vertex-wireless-headset",
+    "name": "Vertex Wireless Headset",
+    "category": "Electronics",
+    "price": 149,
+    "rating": 4.4,
+    "reviews": [
+      {"name": "Drew", "rating": 4, "comment": "Very clear audio and lightweight."},
+      {"name": "Sofia", "rating": 5, "comment": "The battery life is fantastic."}
+    ],
+    "specs": {
+      "Battery": "30-hour runtime",
+      "Connection": "Bluetooth 5.2",
+      "Noise": "Passive isolation"
+    },
+    "variants": [
+      {"color": "Graphite", "stock": 13},
+      {"color": "Pearl White", "stock": 6}
+    ],
+    "summary": "A work-ready wireless headset with long battery life, balanced audio, and minimalist comfort."   
+  },
+  {
+    "id": "aura-laptop-stand",
+    "name": "Aura Laptop Stand",
+    "category": "Accessories",
+    "price": 64,
+    "rating": 4.7,
+    "reviews": [
+      {"name": "Mina", "rating": 5, "comment": "Solid, stable, and perfect for remote work."},
+      {"name": "Leo", "rating": 4, "comment": "Helps with posture and fits my ultrabook."}
+    ],
+    "specs": {
+      "Angle": "27° ergonomic tilt",
+      "Material": "Anodized aluminum",
+      "Compatibility": "Up to 16-inch laptops"
+    },
+    "variants": [
+      {"color": "Space Gray", "stock": 18},
+      {"color": "Silver", "stock": 15}
+    ],
+    "summary": "An elegant adjustable stand for desks, designed to improve posture and keep your workspace tidy."  
+  },
+  {
+    "id": "sol-station-desk-lamp",
+    "name": "Sol Station Desk Lamp",
+    "category": "Home",
+    "price": 88,
+    "rating": 4.6,
+    "reviews": [
+      {"name": "Nina", "rating": 5, "comment": "Soft lighting and clean modern design."},
+      {"name": "Kai", "rating": 4, "comment": "Great for late-night work sessions."}
+    ],
+    "specs": {
+      "Light": "Warm LED",
+      "Controls": "Touch dimming",
+      "Features": "USB charging port"
+    },
+    "variants": [
+      {"color": "Matte Black", "stock": 12},
+      {"color": "Pearl", "stock": 9}
+    ],
+    "summary": "A modern desk lamp with adjustable lighting, soft glow, and integrated charging for workspaces."  
+  }
+]
